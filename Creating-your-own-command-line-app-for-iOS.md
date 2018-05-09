@@ -7,11 +7,11 @@ Example: [CLI App](https://github.com/ColdGrub1384/LibTerm/tree/master/CLI%20App
 - Create a file named `main.swift`.
 - In `main.swift`, write this code:
 
+```swift
 import Foundation
 import CommandLauncher
 import UITerminal
 
-```swift
 class CLI: Command {
     
     override func main(argc: Int, argv: [String]) -> Int {
