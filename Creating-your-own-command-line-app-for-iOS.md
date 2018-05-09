@@ -1,5 +1,27 @@
-Open [CLI App/](https://github.com/ColdGrub1384/LibTerm/tree/master/CLI%20App)CLI App.xcodeproj.
+Example: [CLI App](https://github.com/ColdGrub1384/LibTerm/tree/master/CLI%20App).
 
-Change the name of your app, the bundle ID, the app icon and sign the app.
+- Create a new iOS application from Xcode.
+- Drag `LibTerm.xcodeproj` into your project.
+- Go to `your project > Targets > your app > General > Embedded Binaries`. Click the "+" button and add: `Pisth_Shared.framework`, `Pisth_Terminal.framework`, `UITerminal.framework` and `CommandLauncher.framework`.
+- In your project, remove `AppDelegate.swift`, `ViewController.swift` and `Main.storyboard`.
+- Create a file named `main.swift`.
+- In `main.swift`, write this code:
 
-Now, just write your code in the `main(argc:argv:)` function inside [CLI App/CLI App/main.swift](https://github.com/ColdGrub1384/LibTerm/blob/master/CLI%20App/CLI%20App/main.swift).
+import Foundation
+import CommandLauncher
+import UITerminal
+
+```swift
+class CLI: Command {
+    
+    override func main(argc: Int, argv: [String]) -> Int {
+                
+        // Write code here.
+        tprint("Hello World!")
+        
+        while true { sleep(UInt32(0.5)) /* Sleep is needed in release mode */ }
+    }
+}
+
+CommandLineApplicationMain(CommandLine.argc, CommandLine.arguments, NSStringFromClass(CLI.self))
+```
