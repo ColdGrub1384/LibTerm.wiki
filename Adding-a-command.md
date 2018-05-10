@@ -16,3 +16,5 @@ public override func main(argc: Int, argv: [String]) -> Int {
 and put your code here.
 
 To launch the command, write `<The name of your framework> <arguments>`
+
+See [`Command`](https://coldgrub1384.github.io/LibTerm/Classes/Command.html) for more information.
