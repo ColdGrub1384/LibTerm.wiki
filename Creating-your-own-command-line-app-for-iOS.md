@@ -19,7 +19,7 @@ class CLI: Command {
         // Write code here.
         tprint("Hello World!")
         
-        while true { sleep(UInt32(0.5)) /* Sleep is needed in release mode */ }
+        wait() /* Don't use a loop in release mode */
     }
 }
 
