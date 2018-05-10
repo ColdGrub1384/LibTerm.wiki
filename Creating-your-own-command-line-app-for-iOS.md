@@ -25,3 +25,5 @@ class CLI: Command {
 
 CommandLineApplicationMain(CommandLine.argc, CommandLine.arguments, NSStringFromClass(CLI.self))
 ```
+
+See [`Command`](https://coldgrub1384.github.io/LibTerm/Classes/Command.html) for more information.
